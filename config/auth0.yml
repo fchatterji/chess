@@ -1,0 +1,5 @@
+# ./config/auth0.yml
+development:
+  auth0_domain: ***REMOVED***
+  auth0_client_id: ***REMOVED***
+  auth0_client_secret: ***REMOVED***
