@@ -29,3 +29,17 @@
 
 # Ignore master key for decrypting credentials and more.
 /config/master.key
+
+# Local environment settings (copy .env.example to .env)
+.env
+.env.*
+!.env.example
+
+# Tooling and OS junk
+.venv/
+node_modules/
+__pycache__/
+/coverage
+*.log
+.DS_Store
+Thumbs.db

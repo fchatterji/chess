@@ -1,6 +1,6 @@
 # frozen_string_literal: true
 
-# ./config/initializers/auth0.rb
+# Auth0 settings come from config/auth0.yml, which reads them from the environment.
 AUTH0_CONFIG = Rails.application.config_for(:auth0)
 
 Rails.application.config.middleware.use OmniAuth::Builder do
