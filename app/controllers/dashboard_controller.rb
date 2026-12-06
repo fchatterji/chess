@@ -1,11 +1,11 @@
 # frozen_string_literal: true
 
-# ./app/controllers/dashboard_controller.rb
+# Shows the profile of the user logged in through Auth0.
 class DashboardController < ApplicationController
   include Secured
 
   def show
-    # session[:userinfo] was saved earlier on Auth0Controller#callback
+    # session[:userinfo] is set by Auth0Controller#callback
     @user = session[:userinfo]
   end
 end

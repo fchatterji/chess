@@ -1,14 +1,14 @@
 # frozen_string_literal: true
 
-# ./app/controllers/concerns/secured.rb
+# Redirects to the home page unless a user is logged in through Auth0.
 module Secured
   extend ActiveSupport::Concern
 
   included do
-    before_action :logged_in_using_omniauth?
+    before_action :require_login
   end
 
-  def logged_in_using_omniauth?
-    redirect_to '/' unless session[:userinfo].present?
+  def require_login
+    redirect_to '/' if session[:userinfo].blank?
   end
 end
