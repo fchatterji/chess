@@ -1,0 +1,16 @@
+plugins:
+  - rubocop-rails
+
+AllCops:
+  NewCops: enable
+  Exclude:
+    - bin/**/*
+    - db/schema.rb
+    - log/**/*
+    - node_modules/**/*
+    - tmp/**/*
+    - vendor/**/*
+
+# Rails classes and concerns here are small and self-explanatory.
+Style/Documentation:
+  Enabled: false

@@ -45,6 +45,10 @@ group :development, :test do
 
   # Load settings from .env [https://github.com/bkeepers/dotenv]
   gem 'dotenv'
+
+  # Lint and format [https://rubocop.org]
+  gem 'rubocop', require: false
+  gem 'rubocop-rails', require: false
 end
 
 group :development do
