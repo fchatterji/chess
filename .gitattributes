@@ -1,5 +1,10 @@
 # See https://git-scm.com/docs/gitattributes for more about git attribute files.
 
+# Normalize line endings to LF in the repo and the working tree.
+* text=auto eol=lf
+*.png binary
+*.ico binary
+
 # Mark the database schema as having been generated.
 db/schema.rb linguist-generated
 
