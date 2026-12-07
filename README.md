@@ -56,8 +56,8 @@ dashboard login guard. CI runs the same commands against Postgres 17 and Redis 7
   runners, and the old lock failed to build (nio4r 2.5.8 does not compile with current GCC). Rails 7.0 is
   also EOL. The only test called a route helper that did not exist, `/auth/failure` had no template, and
   the logout button used a relative URL.
-- An Auth0 client secret and a local database password were committed in early history. They are no
-  longer in the code, but the Auth0 secret should be rotated in the Auth0 dashboard.
+- An Auth0 client secret and a local database password were committed in early history. They were
+  purged from git history in 2026 and the Auth0 secret was rotated.
 - On Windows, Redis can run in WSL, Docker or Memurai.
 - No deploy target is configured; production needs `SECRET_KEY_BASE` (or `config/master.key`), the
   database and Auth0 env vars and `REDIS_URL`.
